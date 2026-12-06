@@ -1,0 +1,20 @@
+{
+  "name": "aiosql",
+  "package": "aiosql",
+  "version": "1.0.0",
+  "title": "مكتبة aiosql — مكتبة aiosql للغة APL للغة APL",
+  "description": "مكتبة aiosql للغة APL. كلمات عربية للغة APL تلف حزمة aiosql.",
+  "entry": "aiosql_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiosql"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiosql"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiosql"
+}
