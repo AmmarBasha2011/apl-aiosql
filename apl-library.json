@@ -3,7 +3,7 @@
  "package": "aiosql",
  "version": "1.0.0",
  "title": "مكتبة aiosql للغة APL",
- "description": "مكتبة aiosql للغة APL. كلمات عربية للغة APL تلف حزمة aiosql.",
+ "description": "استعلامات SQL في ملفات بأسماء عربية: أنواع العمليات وربطها بمشغّلات قواعد البيانات.",
  "entry": "aiosql_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
